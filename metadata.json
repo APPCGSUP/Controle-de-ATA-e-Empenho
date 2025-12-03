@@ -1,0 +1,5 @@
+{
+  "name": "SGC - Gestão de Atas e Empenhos",
+  "description": "Sistema profissional para controle de Atas de Registro de Preços, Empenhos e Notas Fiscais com controle de saldos quantitativos e financeiros e painel de vigência.",
+  "requestFramePermissions": []
+}
